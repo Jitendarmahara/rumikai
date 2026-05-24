@@ -9,24 +9,15 @@ import {
   useVideoConfig,
 } from "remotion";
 import { TheBoldFont } from "../load-font";
+import type { Theme } from "./themes";
 
 const fontFamily = TheBoldFont;
-
-const container: React.CSSProperties = {
-  justifyContent: "center",
-  alignItems: "center",
-  top: undefined,
-  bottom: 350,
-  height: 150,
-};
-
-const DESIRED_FONT_SIZE = 120;
-const HIGHLIGHT_COLOR = "#39E508";
 
 export const Page: React.FC<{
   readonly enterProgress: number;
   readonly page: TikTokPage;
-}> = ({ enterProgress, page }) => {
+  readonly theme: Theme;
+}> = ({ enterProgress, page, theme }) => {
   const frame = useCurrentFrame();
   const { width, fps } = useVideoConfig();
   const timeInMs = (frame / fps) * 1000;
@@ -38,15 +29,25 @@ export const Page: React.FC<{
     textTransform: "uppercase",
   });
 
-  const fontSize = Math.min(DESIRED_FONT_SIZE, fittedText.fontSize);
+  const fontSize = Math.min(120, fittedText.fontSize);
+
+  const strokeWidth = theme.strokeColor === "transparent" ? "0px" : "20px";
 
   return (
-    <AbsoluteFill style={container}>
+    <AbsoluteFill
+      style={{
+        justifyContent: "center",
+        alignItems: "center",
+        top: undefined,
+        bottom: theme.subtitlePosition.bottom,
+        height: theme.subtitlePosition.height,
+      }}
+    >
       <div
         style={{
           fontSize,
-          color: "white",
-          WebkitTextStroke: "20px black",
+          color: theme.textColor,
+          WebkitTextStroke: `${strokeWidth} ${theme.strokeColor}`,
           paintOrder: "stroke",
           transform: makeTransform([
             scale(interpolate(enterProgress, [0, 1], [0.8, 1])),
@@ -78,7 +79,7 @@ export const Page: React.FC<{
                 style={{
                   display: "inline",
                   whiteSpace: "pre",
-                  color: active ? HIGHLIGHT_COLOR : "white",
+                  color: active ? theme.highlightColor : theme.inactiveColor,
                 }}
               >
                 {t.text}

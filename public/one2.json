@@ -1,0 +1,121 @@
+[
+  {
+    "text": "(music)",
+    "startMs": 0,
+    "endMs": 2000,
+    "timestampMs": 1980,
+    "confidence": 0.91727
+  },
+  {
+    "text": " Oh,",
+    "startMs": 2000,
+    "endMs": 4000,
+    "timestampMs": 2580,
+    "confidence": 0.410216
+  },
+  {
+    "text": " no,",
+    "startMs": 4000,
+    "endMs": 4000,
+    "timestampMs": 2700,
+    "confidence": 0.350674
+  },
+  {
+    "text": " no,",
+    "startMs": 4000,
+    "endMs": 4000,
+    "timestampMs": 3100,
+    "confidence": 0.98386
+  },
+  {
+    "text": " it's",
+    "startMs": 4000,
+    "endMs": 4000,
+    "timestampMs": 3440,
+    "confidence": 0.256573
+  },
+  {
+    "text": " off.",
+    "startMs": 4000,
+    "endMs": 4000,
+    "timestampMs": 4340,
+    "confidence": 0.311038
+  },
+  {
+    "text": " Yo,",
+    "startMs": 4000,
+    "endMs": 7070,
+    "timestampMs": 12880,
+    "confidence": 0.54354
+  },
+  {
+    "text": " that's",
+    "startMs": 7070,
+    "endMs": 11670,
+    "timestampMs": 13420,
+    "confidence": 0.533349
+  },
+  {
+    "text": " hot.",
+    "startMs": 11670,
+    "endMs": 14000,
+    "timestampMs": 13760,
+    "confidence": 0.664822
+  },
+  {
+    "text": " ♪",
+    "startMs": 14000,
+    "endMs": 14190,
+    "timestampMs": 14000,
+    "confidence": 0.37789
+  },
+  {
+    "text": " Like",
+    "startMs": 14190,
+    "endMs": 14460,
+    "timestampMs": 14220,
+    "confidence": 0.26505
+  },
+  {
+    "text": " this",
+    "startMs": 14460,
+    "endMs": 14730,
+    "timestampMs": 14440,
+    "confidence": 0.178768
+  },
+  {
+    "text": " is",
+    "startMs": 14730,
+    "endMs": 14860,
+    "timestampMs": 14640,
+    "confidence": 0.64754
+  },
+  {
+    "text": " all",
+    "startMs": 14860,
+    "endMs": 15060,
+    "timestampMs": 14880,
+    "confidence": 0.558524
+  },
+  {
+    "text": " I",
+    "startMs": 15060,
+    "endMs": 15120,
+    "timestampMs": 15140,
+    "confidence": 0.562202
+  },
+  {
+    "text": " need",
+    "startMs": 15120,
+    "endMs": 15390,
+    "timestampMs": 15180,
+    "confidence": 0.920688
+  },
+  {
+    "text": " ♪",
+    "startMs": 15390,
+    "endMs": 15640,
+    "timestampMs": 15620,
+    "confidence": 0.789682
+  }
+]

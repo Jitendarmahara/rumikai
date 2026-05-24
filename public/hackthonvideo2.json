@@ -1,0 +1,58 @@
+[
+  {
+    "text": "still",
+    "startMs": 190,
+    "endMs": 1010,
+    "timestampMs": 320,
+    "confidence": 0.181313
+  },
+  {
+    "text": " awake",
+    "startMs": 1010,
+    "endMs": 2000,
+    "timestampMs": 620,
+    "confidence": 0.997033
+  },
+  {
+    "text": " working",
+    "startMs": 2000,
+    "endMs": 2890,
+    "timestampMs": 2100,
+    "confidence": 0.411923
+  },
+  {
+    "text": " hard",
+    "startMs": 2890,
+    "endMs": 3440,
+    "timestampMs": 3000,
+    "confidence": 0.993449
+  },
+  {
+    "text": " and",
+    "startMs": 3440,
+    "endMs": 5290,
+    "timestampMs": 4000,
+    "confidence": 0.862792
+  },
+  {
+    "text": " he's",
+    "startMs": 5290,
+    "endMs": 5850,
+    "timestampMs": 5460,
+    "confidence": 0.88685
+  },
+  {
+    "text": " locked",
+    "startMs": 5850,
+    "endMs": 6240,
+    "timestampMs": 6220,
+    "confidence": 0.961289
+  },
+  {
+    "text": " in",
+    "startMs": 6240,
+    "endMs": 7200,
+    "timestampMs": 6780,
+    "confidence": 0.973903
+  }
+]

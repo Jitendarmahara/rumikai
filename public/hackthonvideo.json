@@ -1,0 +1,128 @@
+[
+  {
+    "text": "So",
+    "startMs": 60,
+    "endMs": 390,
+    "timestampMs": 820,
+    "confidence": 0.687786
+  },
+  {
+    "text": " right",
+    "startMs": 390,
+    "endMs": 850,
+    "timestampMs": 1340,
+    "confidence": 0.644777
+  },
+  {
+    "text": " now",
+    "startMs": 850,
+    "endMs": 1210,
+    "timestampMs": 1640,
+    "confidence": 0.997535
+  },
+  {
+    "text": " it's",
+    "startMs": 1210,
+    "endMs": 1690,
+    "timestampMs": 2160,
+    "confidence": 0.695145
+  },
+  {
+    "text": " 6",
+    "startMs": 1690,
+    "endMs": 2050,
+    "timestampMs": 3160,
+    "confidence": 0.911805
+  },
+  {
+    "text": " a.m.",
+    "startMs": 2050,
+    "endMs": 3000,
+    "timestampMs": 3720,
+    "confidence": 0.441267
+  },
+  {
+    "text": " in",
+    "startMs": 3000,
+    "endMs": 3250,
+    "timestampMs": 3920,
+    "confidence": 0.974024
+  },
+  {
+    "text": " the",
+    "startMs": 3250,
+    "endMs": 3610,
+    "timestampMs": 4040,
+    "confidence": 0.997212
+  },
+  {
+    "text": " morning",
+    "startMs": 3610,
+    "endMs": 4510,
+    "timestampMs": 4440,
+    "confidence": 0.994526
+  },
+  {
+    "text": " and",
+    "startMs": 4510,
+    "endMs": 5120,
+    "timestampMs": 5120,
+    "confidence": 0.593727
+  },
+  {
+    "text": " we",
+    "startMs": 5120,
+    "endMs": 5200,
+    "timestampMs": 5300,
+    "confidence": 0.949785
+  },
+  {
+    "text": " are",
+    "startMs": 5200,
+    "endMs": 5330,
+    "timestampMs": 5360,
+    "confidence": 0.621158
+  },
+  {
+    "text": " still",
+    "startMs": 5330,
+    "endMs": 5560,
+    "timestampMs": 5580,
+    "confidence": 0.980073
+  },
+  {
+    "text": " working",
+    "startMs": 5560,
+    "endMs": 5760,
+    "timestampMs": 5960,
+    "confidence": 0.984716
+  },
+  {
+    "text": " on",
+    "startMs": 5760,
+    "endMs": 6160,
+    "timestampMs": 6280,
+    "confidence": 0.988152
+  },
+  {
+    "text": " a",
+    "startMs": 6160,
+    "endMs": 6200,
+    "timestampMs": 6420,
+    "confidence": 0.921473
+  },
+  {
+    "text": " hackathon",
+    "startMs": 6200,
+    "endMs": 6600,
+    "timestampMs": 6540,
+    "confidence": 0.759409
+  },
+  {
+    "text": " project.",
+    "startMs": 6600,
+    "endMs": 7500,
+    "timestampMs": 7260,
+    "confidence": 0.798388
+  }
+]

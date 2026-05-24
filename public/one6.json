@@ -1,0 +1,44 @@
+[
+  {
+    "text": "(people",
+    "startMs": 0,
+    "endMs": 1150,
+    "timestampMs": 2980,
+    "confidence": 0.219895
+  },
+  {
+    "text": " chattering)",
+    "startMs": 1150,
+    "endMs": 3000,
+    "timestampMs": 2980,
+    "confidence": 0.48387
+  },
+  {
+    "text": " (people",
+    "startMs": 3000,
+    "endMs": 4150,
+    "timestampMs": 5740,
+    "confidence": 0.242016
+  },
+  {
+    "text": " chattering)",
+    "startMs": 4150,
+    "endMs": 6000,
+    "timestampMs": 5740,
+    "confidence": 0.465081
+  },
+  {
+    "text": " (people",
+    "startMs": 6000,
+    "endMs": 6530,
+    "timestampMs": 7120,
+    "confidence": 0.182409
+  },
+  {
+    "text": " chattering)",
+    "startMs": 6530,
+    "endMs": 7400,
+    "timestampMs": 7120,
+    "confidence": 0.443542
+  }
+]

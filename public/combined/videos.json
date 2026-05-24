@@ -1,0 +1,32 @@
+[
+  {
+    "src": "one.mp4",
+    "startMs": 0,
+    "durationMs": 5801
+  },
+  {
+    "src": "one1.mp4",
+    "startMs": 5801,
+    "durationMs": 75071
+  },
+  {
+    "src": "one2.mp4",
+    "startMs": 80872,
+    "durationMs": 15785
+  },
+  {
+    "src": "one4.mp4",
+    "startMs": 96657,
+    "durationMs": 12436
+  },
+  {
+    "src": "one5.mp4",
+    "startMs": 109093,
+    "durationMs": 10708
+  },
+  {
+    "src": "one6.mp4",
+    "startMs": 119801,
+    "durationMs": 7551
+  }
+]

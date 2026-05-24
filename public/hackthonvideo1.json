@@ -1,0 +1,184 @@
+[
+  {
+    "text": "here",
+    "startMs": 70,
+    "endMs": 990,
+    "timestampMs": 1480,
+    "confidence": 0.303039
+  },
+  {
+    "text": " is",
+    "startMs": 990,
+    "endMs": 1480,
+    "timestampMs": 1720,
+    "confidence": 0.95082
+  },
+  {
+    "text": " one",
+    "startMs": 1480,
+    "endMs": 2240,
+    "timestampMs": 2060,
+    "confidence": 0.835221
+  },
+  {
+    "text": " Paji",
+    "startMs": 2240,
+    "endMs": 2810,
+    "timestampMs": 2620,
+    "confidence": 0.123729
+  },
+  {
+    "text": " sleeping",
+    "startMs": 2810,
+    "endMs": 4070,
+    "timestampMs": 3280,
+    "confidence": 0.944131
+  },
+  {
+    "text": " there",
+    "startMs": 4070,
+    "endMs": 4220,
+    "timestampMs": 4240,
+    "confidence": 0.28988
+  },
+  {
+    "text": " is",
+    "startMs": 4220,
+    "endMs": 4320,
+    "timestampMs": 4400,
+    "confidence": 0.970473
+  },
+  {
+    "text": " another",
+    "startMs": 4320,
+    "endMs": 4670,
+    "timestampMs": 4880,
+    "confidence": 0.90491
+  },
+  {
+    "text": " asshole",
+    "startMs": 4670,
+    "endMs": 5720,
+    "timestampMs": 5700,
+    "confidence": 0.580117
+  },
+  {
+    "text": " sleeping",
+    "startMs": 5720,
+    "endMs": 6910,
+    "timestampMs": 6240,
+    "confidence": 0.968734
+  },
+  {
+    "text": " and",
+    "startMs": 6910,
+    "endMs": 7000,
+    "timestampMs": 7120,
+    "confidence": 0.754052
+  },
+  {
+    "text": " here",
+    "startMs": 7000,
+    "endMs": 7280,
+    "timestampMs": 7340,
+    "confidence": 0.941724
+  },
+  {
+    "text": " this",
+    "startMs": 7280,
+    "endMs": 7500,
+    "timestampMs": 7620,
+    "confidence": 0.853803
+  },
+  {
+    "text": " is",
+    "startMs": 7500,
+    "endMs": 11340,
+    "timestampMs": 8000,
+    "confidence": 0.980694
+  },
+  {
+    "text": " Pawnee",
+    "startMs": 11340,
+    "endMs": 12810,
+    "timestampMs": 8160,
+    "confidence": 0.0736108
+  },
+  {
+    "text": " motherfucker",
+    "startMs": 12810,
+    "endMs": 13130,
+    "timestampMs": 9420,
+    "confidence": 0.881032
+  },
+  {
+    "text": " sleeping",
+    "startMs": 13130,
+    "endMs": 13370,
+    "timestampMs": 10260,
+    "confidence": 0.985789
+  },
+  {
+    "text": " and",
+    "startMs": 13370,
+    "endMs": 13450,
+    "timestampMs": 11780,
+    "confidence": 0.892052
+  },
+  {
+    "text": " we",
+    "startMs": 13450,
+    "endMs": 13500,
+    "timestampMs": 12460,
+    "confidence": 0.994696
+  },
+  {
+    "text": " are",
+    "startMs": 13500,
+    "endMs": 13580,
+    "timestampMs": 12800,
+    "confidence": 0.992968
+  },
+  {
+    "text": " testing",
+    "startMs": 13580,
+    "endMs": 13860,
+    "timestampMs": 13880,
+    "confidence": 0.946229
+  },
+  {
+    "text": " our",
+    "startMs": 13860,
+    "endMs": 14020,
+    "timestampMs": 14120,
+    "confidence": 0.971117
+  },
+  {
+    "text": " project",
+    "startMs": 14020,
+    "endMs": 14740,
+    "timestampMs": 14540,
+    "confidence": 0.972667
+  },
+  {
+    "text": " we",
+    "startMs": 14740,
+    "endMs": 14780,
+    "timestampMs": 14940,
+    "confidence": 0.864232
+  },
+  {
+    "text": " have",
+    "startMs": 14780,
+    "endMs": 15060,
+    "timestampMs": 15160,
+    "confidence": 0.994291
+  },
+  {
+    "text": " some",
+    "startMs": 15060,
+    "endMs": 15360,
+    "timestampMs": 15340,
+    "confidence": 0.976563
+  }
+]

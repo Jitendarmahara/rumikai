@@ -1,0 +1,79 @@
+[
+  {
+    "text": "Hello",
+    "startMs": 0,
+    "endMs": 550,
+    "timestampMs": 800,
+    "confidence": 0.910575
+  },
+  {
+    "text": " guys,",
+    "startMs": 550,
+    "endMs": 1210,
+    "timestampMs": 1480,
+    "confidence": 0.987662
+  },
+  {
+    "text": " we",
+    "startMs": 1210,
+    "endMs": 1430,
+    "timestampMs": 2720,
+    "confidence": 0.9144
+  },
+  {
+    "text": " are",
+    "startMs": 1430,
+    "endMs": 1760,
+    "timestampMs": 2760,
+    "confidence": 0.987732
+  },
+  {
+    "text": " here.",
+    "startMs": 1760,
+    "endMs": 2530,
+    "timestampMs": 3300,
+    "confidence": 0.46099
+  },
+  {
+    "text": " We",
+    "startMs": 2530,
+    "endMs": 2750,
+    "timestampMs": 3880,
+    "confidence": 0.944016
+  },
+  {
+    "text": " are",
+    "startMs": 2750,
+    "endMs": 3080,
+    "timestampMs": 4020,
+    "confidence": 0.998628
+  },
+  {
+    "text": " going",
+    "startMs": 3080,
+    "endMs": 3630,
+    "timestampMs": 4080,
+    "confidence": 0.97845
+  },
+  {
+    "text": " to",
+    "startMs": 3630,
+    "endMs": 3850,
+    "timestampMs": 4080,
+    "confidence": 0.999992
+  },
+  {
+    "text": " have",
+    "startMs": 3850,
+    "endMs": 4290,
+    "timestampMs": 4080,
+    "confidence": 0.46811
+  },
+  {
+    "text": " sex.",
+    "startMs": 4290,
+    "endMs": 5000,
+    "timestampMs": 4360,
+    "confidence": 0.99992
+  }
+]

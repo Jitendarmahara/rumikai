@@ -1,0 +1,44 @@
+[
+  {
+    "text": "[SIDE",
+    "startMs": 0,
+    "endMs": 910,
+    "timestampMs": 2800,
+    "confidence": 0.988927
+  },
+  {
+    "text": " CONVERSATION]",
+    "startMs": 910,
+    "endMs": 3360,
+    "timestampMs": 3240,
+    "confidence": 1
+  },
+  {
+    "text": " [SIDE",
+    "startMs": 3360,
+    "endMs": 4270,
+    "timestampMs": 4500,
+    "confidence": 0.653273
+  },
+  {
+    "text": " CONVERSATION]",
+    "startMs": 4270,
+    "endMs": 6720,
+    "timestampMs": 6680,
+    "confidence": 0.998789
+  },
+  {
+    "text": " (people",
+    "startMs": 6720,
+    "endMs": 7870,
+    "timestampMs": 8860,
+    "confidence": 0.16366
+  },
+  {
+    "text": " chattering)",
+    "startMs": 7870,
+    "endMs": 9720,
+    "timestampMs": 8860,
+    "confidence": 0.430195
+  }
+]
