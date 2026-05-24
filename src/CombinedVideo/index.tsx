@@ -108,7 +108,7 @@ export const CombinedVideo: React.FC<CombinedVideoProps> = ({
           >
             <AbsoluteFill>
               <OffthreadVideo
-                style={{ objectFit: "cover" }}
+                style={{ objectFit: "cover", width: "100%", height: "100%" }}
                 src={video.src}
               />
             </AbsoluteFill>
